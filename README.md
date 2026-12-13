@@ -38,7 +38,3 @@ Contributions, suggestions, and bug reports are welcome.
 ## License
 
 License information will be added here.
-
-## Screenshots
-
-![ECG Network Monitor](ECG Center.png)
